@@ -1,0 +1,52 @@
+{
+    "comment": "BTDA FSI Packet Configuration Template",
+    "configuration_method": "Use either method 1 (btda_unit + observation_mode) or method 2 (apid + logical_address)",
+    
+    "_method_1_simplified": {
+        "btda_unit": "BTDA1",
+        "observation_mode": "EARTH_OBSERVATION"
+    },
+    
+    "_method_2_manual": {
+        "apid": 698,
+        "logical_address": "0x29"
+    },
+    
+    "sequence_count_start": 0,
+    "packet_count": 100,
+    "samples_per_packet": 650,
+    
+    "time_s_start": 0,
+    "time_40_start": 0,
+    
+    "hk_temp_det": 2500,
+    "hk_temp_prox": 2450,
+    "hk_temp_fee": 2600,
+    "hk_volt_det": 1000,
+    "hk_volt_5vp": 500,
+    "hk_volt_5vn": -500,
+    
+    "operational_cycle_counter": 0,
+    "zpd_timestamp_seconds": 0,
+    "zpd_timestamp_fractions": 0,
+    "zpd_dwell_number": 0,
+    
+    "use_random_samples": true,
+    
+    "_available_options": {
+        "btda_units": ["BTDA1", "BTDA2"],
+        "observation_modes": [
+            "EARTH_OBSERVATION",
+            "BLACKBODY_CALIBRATION",
+            "DEEPSPACE_CALIBRATION",
+            "EXTENDED_BLACKBODY",
+            "EXTENDED_DEEPSPACE",
+            "MOON_CALIBRATION",
+            "EARTH_CALIBRATION"
+        ],
+        "apid_ranges": {
+            "BTDA1": "698-794",
+            "BTDA2": "810-906"
+        }
+    }
+}
